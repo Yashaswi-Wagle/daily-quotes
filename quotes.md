@@ -957,3 +957,8 @@ A new quote is automatically added here every day using GitHub Actions.
 > "Always be a first-rate version of yourself, instead of a second-rate version of someone else."
 > — Judy Garland
 
+
+### December 23, 2026
+> "There is always risk, so learn to manage risk instead of avoiding it."
+> — Robert Kiyosaki
+
