@@ -967,3 +967,8 @@ A new quote is automatically added here every day using GitHub Actions.
 > "Here is the test to find whether your mission on earth is finished. If you're alive, it isn't."
 > — Richard Bach
 
+
+### December 25, 2026
+> "I'm not afraid of death, but I'm in no hurry to die."
+> — Stephen Hawking
+
