@@ -982,3 +982,8 @@ A new quote is automatically added here every day using GitHub Actions.
 > "Remember that sometimes not getting what you want is a wonderful stroke of luck."
 > — Dalai Lama
 
+
+### December 28, 2026
+> "The one who praises you is a thief. The one who criticizes you is your true friend."
+> — Seungsahn
+
